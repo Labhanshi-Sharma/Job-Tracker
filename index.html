@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home | JobTrackr</title>
+  <meta name="description" content="Track job applications and check resume keywords against a job description.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="topbar">
+    <a href="index.html" class="logo">JobTrackr</a>
+    <nav class="nav">
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="board.html">Board</a>
+      <a href="matcher.html">Keyword check</a>
+      <a href="dashboard.html">Dashboard</a>
+      <a href="about.html">About</a>
+    </nav>
+    <div class="actions">
+      <button type="button" id="themeToggle" class="btn btn-ghost">Dark mode</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>Every application, one clear board.</h1>
+      <p>See where you applied, what needs a follow-up and which skills your resume is missing.</p>
+      <a href="board.html" class="btn btn-ghost hero-btn">Open your board</a>
+    </section>
+    <section class="section tiles">
+      <a class="tile" href="board.html"><h2>Board</h2><p>Add jobs and move them between stages.</p></a>
+      <a class="tile" href="matcher.html"><h2>Keyword check</h2><p>Compare your resume with a job description.</p></a>
+      <a class="tile" href="dashboard.html"><h2>Dashboard</h2><p>See your progress and follow-ups.</p></a>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Built by Labhanshi Sharma. Your data stays in this browser.</p>
+  </footer>
+
+  <script src="js/storage.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

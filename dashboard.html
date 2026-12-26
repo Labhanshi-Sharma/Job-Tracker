@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard | JobTrackr</title>
+  <meta name="description" content="Track job applications and check resume keywords against a job description.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="topbar">
+    <a href="index.html" class="logo">JobTrackr</a>
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="board.html">Board</a>
+      <a href="matcher.html">Keyword check</a>
+      <a href="dashboard.html" aria-current="page">Dashboard</a>
+      <a href="about.html">About</a>
+    </nav>
+    <div class="actions">
+      <button type="button" id="themeToggle" class="btn btn-ghost">Dark mode</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>Your progress</h1>
+      <dl class="stats">
+        <div class="stat stat-applied"><dt>Applied</dt><dd id="countApplied">0</dd></div>
+        <div class="stat stat-interview"><dt>Interview</dt><dd id="countInterview">0</dd></div>
+        <div class="stat stat-offer"><dt>Offer</dt><dd id="countOffer">0</dd></div>
+        <div class="stat stat-rejected"><dt>Rejected</dt><dd id="countRejected">0</dd></div>
+      </dl>
+
+    </section>
+    <section class="section">
+      <h2>Applications by status</h2>
+      <div id="chart" class="panel"></div>
+    </section>
+    <section class="section">
+      <h2>Upcoming follow-ups</h2>
+      <ul id="followList" class="panel"></ul>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Built by Labhanshi Sharma. Your data stays in this browser.</p>
+  </footer>
+
+  <script src="js/storage.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
